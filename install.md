@@ -12,6 +12,5 @@
 ***
 ## The database   
 
-1. Data model and sql -script - file 
-        
+1. Data model and sql -script - file   https://github.com/kirapythia/pythia-backend/tree/master/pythia-db        
 1. A technical user, pythiaservice, that can connect to the **pythia** database, create and has CRUD rights
