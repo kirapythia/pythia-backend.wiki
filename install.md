@@ -12,5 +12,6 @@
 ***
 ## The database   
 
-1. Data model and sql -script - file         
+1. Data model and sql -script - file 
+        
 1. A technical user, pythiaservice, that can connect to the **pythia** database, create and has CRUD rights
