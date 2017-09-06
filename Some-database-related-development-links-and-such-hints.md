@@ -8,3 +8,5 @@
 
 ### Postgresql JDBC driver
 [JDBC driver docs](https://jdbc.postgresql.org )
+
+Especially, [Java 8 date and time mappings](https://jdbc.postgresql.org/documentation/head/java8-date-time.html)
