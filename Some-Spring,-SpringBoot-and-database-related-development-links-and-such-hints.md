@@ -15,4 +15,7 @@
 ### Postgresql JDBC driver
 [JDBC driver docs](https://jdbc.postgresql.org )
 
-Especially, [Java 8 date and time mappings](https://jdbc.postgresql.org/documentation/head/java8-date-time.html)
+Especially, [Java 8 date and time mappings](https://jdbc.postgresql.org/documentation/head/java8-date-time.html)   
+
+### HasCode and Equals   
+https://www.cs.helsinki.fi/group/java/k14-materiaali/ohja/viikko8/   
