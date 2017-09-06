@@ -7,4 +7,4 @@
 [Hibernate ORM docs](http://hibernate.org/orm/documentation/5.2/)
 
 ### Postgresql JDBC driver
-[JDBC driver docs](https://jdbc.postgresql.org/index.htm)
+[JDBC driver docs](https://jdbc.postgresql.org )
