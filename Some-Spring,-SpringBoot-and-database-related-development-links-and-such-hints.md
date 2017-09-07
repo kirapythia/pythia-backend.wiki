@@ -5,7 +5,7 @@
 
 [Spring Framework](https://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/)
 
-[Baeldung stuff](http://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
+[Baeldung Rest stuff](http://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
 
 ## Relational database i.e Postgresql
 ### Spring Data
