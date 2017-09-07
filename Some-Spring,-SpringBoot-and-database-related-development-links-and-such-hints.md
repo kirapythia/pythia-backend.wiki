@@ -4,6 +4,7 @@
 [SpringBoot](https://docs.spring.io/spring-boot/docs/1.5.6.RELEASE/reference/htmlsingle/)
 
 [Spring Framework](https://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/)
+[Baeldung stuff](http://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
 
 ## Relational database i.e Postgresql
 ### Spring Data
