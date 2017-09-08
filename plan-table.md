@@ -1,5 +1,5 @@
 ## Plan / Suunnitelma
-* This is the table for all plan type documents.    
+* This is the table for all the plan type documents.    
 
 ## Attributes / Kentät
 
