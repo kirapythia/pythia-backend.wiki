@@ -1,6 +1,6 @@
   
 ## Project / Projekti (tai hanke)
-* This is the table for all projects.    
+* This is the table for all the projects.    
 
 ## Attributes / Kentät
 
