@@ -1,10 +1,3 @@
-Plan (suunnitelma)   
-
- 
-
-Attributes 
-
-  
 ## Plan / Suunnitelma
 * This is the table for all plan type documents.    
 
