@@ -1,4 +1,5 @@
 # Areas
+
 ## Spring and SpringBoot
 
 [SpringBoot](https://docs.spring.io/spring-boot/docs/1.5.6.RELEASE/reference/htmlsingle/)
@@ -7,6 +8,8 @@
 
 [Baeldung Rest stuff](http://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
 
+## lombok
+Install lombok to Eclipse or STS by following the following instructions: [lombok instructions](https://projectlombok.org/setup/eclipse)
 ## Relational database i.e Postgresql
 ### Spring Data
 [Spring Data JPA ref. doc](https://docs.spring.io/spring-data/jpa/docs/1.11.6.RELEASE/reference/html/)
