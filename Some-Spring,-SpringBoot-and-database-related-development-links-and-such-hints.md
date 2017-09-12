@@ -7,7 +7,8 @@
 [Spring Framework](https://docs.spring.io/spring/docs/current/spring-framework-reference/htmlsingle/)
 
 [Baeldung Rest stuff](http://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
-
+## Swagger (OpenAPI)
+One good introduction to Swagger with SpringBoot [SpringBoot Swagger](http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
 ## lombok
 Install lombok to Eclipse or STS by following the following instructions: [lombok instructions](https://projectlombok.org/setup/eclipse)
 ## Relational database i.e Postgresql
