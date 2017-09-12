@@ -9,6 +9,8 @@
 [Baeldung Rest stuff](http://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
 ## Swagger (OpenAPI)
 One good introduction to Swagger with SpringBoot [SpringBoot Swagger](http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
+## Rest test tool 
+One among others rest test tool [Postman](https://www.getpostman.com/)
 ## lombok
 Install lombok to Eclipse or STS by following the following instructions: [lombok instructions](https://projectlombok.org/setup/eclipse)
 ## Relational database i.e Postgresql
