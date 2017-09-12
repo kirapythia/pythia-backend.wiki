@@ -25,5 +25,7 @@ Install lombok to Eclipse or STS by following the following instructions: [lombo
 
 Especially, [Java 8 date and time mappings](https://jdbc.postgresql.org/documentation/head/java8-date-time.html)   
 
+## Amazon S3 access
+See [Amazon Java SDK](https://aws.amazon.com/sdk-for-java/)
 ### HasCode and Equals   
 https://www.cs.helsinki.fi/group/java/k14-materiaali/ohja/viikko8/   
