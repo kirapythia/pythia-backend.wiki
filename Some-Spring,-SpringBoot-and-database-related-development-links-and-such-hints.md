@@ -34,4 +34,4 @@ See also [Amazon S3 Baeldung tutorial](http://www.baeldung.com/aws-s3-java)
 [SES developer guide](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/sending-email.html)
 
 ### Spring mail   
-[Baeldung Spring mail](http://www.b[Baeldung Spring mail](http://www.baeldung.com/spring-email)   
+[Baeldung Spring mail](http://www.baeldung.com/spring-email)   
