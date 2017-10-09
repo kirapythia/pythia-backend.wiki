@@ -29,6 +29,7 @@ Especially, [Java 8 date and time mappings](https://jdbc.postgresql.org/document
 See [Amazon Java SDK](https://aws.amazon.com/sdk-for-java/)   
 See also [Amazon S3 Baeldung tutorial](http://www.baeldung.com/aws-s3-java)   
 
+## Mail
 ### Amazon SES 
 [SES developer guide](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/sending-email.html)
 
