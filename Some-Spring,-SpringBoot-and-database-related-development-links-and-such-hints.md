@@ -31,7 +31,8 @@ See also [Amazon S3 Baeldung tutorial](http://www.baeldung.com/aws-s3-java)
 
 ## Mail
 ### Amazon SES 
-[SES developer guide](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/sending-email.html)
+* [SES developer guide](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/sending-email.html)   
 
-### Spring mail   
-[Baeldung Spring mail](http://www.baeldung.com/spring-email)   
+* [AWS credentials provider](http://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html)   
+See Using the Default Credential Provider Chain
+Environment variables–AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY. The AWS SDK for Java uses the EnvironmentVariableCredentialsProvider class to load these credentials.
