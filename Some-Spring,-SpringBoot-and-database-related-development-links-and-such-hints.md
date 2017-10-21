@@ -11,7 +11,7 @@
 One good introduction to Swagger with SpringBoot [SpringBoot Swagger](http://www.baeldung.com/swagger-2-documentation-for-spring-rest-api)
 ## Rest test tool 
 One among others rest test tool [Postman](https://www.getpostman.com/)
-## lombok
+## lombok (OPTIONAL)   
 Install lombok to Eclipse or STS by following the following instructions: [lombok instructions](https://projectlombok.org/setup/eclipse)
 ## Relational database i.e Postgresql
 ### Spring Data
